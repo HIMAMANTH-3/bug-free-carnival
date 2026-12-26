@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "admin-seed",
+      "name": "LG6 Administrator",
+      "email": "admin@lg6laundry.com",
+      "password": "$2a$10$BvpAjsd7sRSvgAdpz6aNgetrb0hgEEd3tbDFyW9/nLGXSB7EfhE7e",
+      "role": "admin"
+    }
+  ],
+  "orders": []
+}
