@@ -22,6 +22,8 @@ A recreated, runnable full-stack college project inspired by the publicly access
 ```bash
 cd backend
 npm install
+cp .env.example .env
+# Replace JWT_SECRET in .env with a long random value.
 npm run dev
 ```
 Backend runs at http://localhost:5000
@@ -34,11 +36,8 @@ npm run dev
 ```
 Open http://localhost:5173
 
-## Demo admin
-- Email: admin@lg6laundry.com
-- Password: Admin@123
-
-Register a normal customer account from the website to test customer features.
+## Demo accounts
+Register an account from the website to test customer features. No administrator credentials are included in the public repository. To test the admin dashboard locally, change a registered user's role to `admin` in `backend/data/db.json`; this local database file is excluded from Git.
 
 ## Project structure
 ```text
